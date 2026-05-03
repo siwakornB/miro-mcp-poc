@@ -1,0 +1,8 @@
+services:
+  miro-mcp:
+    build:
+      context: .
+    env_file:
+      - .env
+    stdin_open: true
+    tty: true

@@ -1,0 +1,31 @@
+{
+  "name": "miro-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP server for Miro board CRUD operations",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "create-story-diagram": "tsx scripts/create-story-diagram.ts",
+    "dev": "tsx watch src/index.ts",
+    "mcp-smoke": "tsx scripts/mcp-smoke.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "start": "node dist/src/index.js",
+    "test": "vitest run",
+    "update-story-diagram-thai": "tsx scripts/update-story-diagram-thai.ts"
+  },
+  "engines": {
+    "node": ">=20.17.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "dotenv": "^16.4.7",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}

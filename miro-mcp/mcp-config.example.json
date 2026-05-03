@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "miro-crud": {
+      "command": "node",
+      "args": [
+        "/Users/salty/sandbox/miro-mcp/dist/src/index.js"
+      ],
+      "env": {
+        "MIRO_ACCESS_TOKEN": "your_miro_access_token",
+        "MIRO_DEFAULT_BOARD_ID": "optional_default_board_id",
+        "MIRO_API_BASE_URL": "https://api.miro.com/v2"
+      }
+    }
+  }
+}
